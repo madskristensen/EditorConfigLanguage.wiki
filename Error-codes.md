@@ -61,9 +61,11 @@ Syntax error. Usually due to random text added to the file that doesn't look lik
 The property name is unknown and might be the result of a typo. If you believe it should be supported, please open a bug on the [issue tracker](https://github.com/madskristensen/EditorConfigLanguage/issues/).
 
 ### EC113
-**Unknown severity**
-Description coming soon...
+**Error level**: Warning
+
+The specified severity is unknown and unsupported by Visual Studio.
 
 ### EC114
-**Unknown value**
-Description coming soon...
+**Error level**: Warning
+
+The specified value is not valid for the property.
