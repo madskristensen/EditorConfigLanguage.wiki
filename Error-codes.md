@@ -31,16 +31,16 @@ These are the EditorConfig error codes seen in Visual Studio's error list.
 **Severity not applicable to property**
 
 ### EC111
-**test**
+**Unknown element**
 
 ### EC112
-**test**
+**Unknown property name**
 
 ### EC113
-**test**
+**Unknown severity**
 
 ### EC114
-**test**
+**Unknown value**
 
 ### EC115
 **Only `root` property allowed**
