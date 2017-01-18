@@ -35,25 +35,30 @@ The `root` property is the only property allowed outside any section and it must
 
 A parent .editorconfig document contains the same property with the same value in a section with the same file globbing pattern. Consider removing the property.
 
-### EC108
-**`root` not allowed in section**
-Description coming soon...
+## EC108
+**Error level**: Warning
 
-### EC109
-**Syntax error in section**
-Description coming soon...
+The `root` property must only be located at the very top of the document outside any section.
 
-### EC110
-**Severity not applicable to property**
-Description coming soon...
+## EC109
+**Error level**: Error
 
-### EC111
-**Unknown element**
-Description coming soon...
+The file globbing pattern contains a syntax error.
 
-### EC112
-**Unknown property name**
-Description coming soon...
+## EC110
+**Error level**: Error
+
+The property does not support a severity to be specified. Only .NET and C# properties support severities.
+
+## EC111
+**Error level**: Error
+
+Syntax error. Usually due to random text added to the file that doesn't look like a section header, property or comment
+
+## EC112
+**Error level**: Warning
+
+The property name is unknown and might be the result of a typo. If you believe it should be supported, please open a bug on the [issue tracker](https://github.com/madskristensen/EditorConfigLanguage/issues/).
 
 ### EC113
 **Unknown severity**
