@@ -1,12 +1,14 @@
 These are the EditorConfig error codes seen in Visual Studio's error list.
 
-### EC101
-**Duplicate property**
-Description coming soon...
+## EC101
+**Error level**: Warning
 
-### EC102
-**Duplicate section**
-Description coming soon...
+The property is overwritten by a duplicate property further down in the same section. It can safely be removed.
+
+## EC102
+**Error level**: Warning
+
+The section is also defined later in the same document. 
 
 ### EC103
 **No files match globbing pattern**
