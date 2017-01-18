@@ -7,28 +7,28 @@ These are the EditorConfig error codes seen in Visual Studio's error list.
 **Duplicate section**
 
 ### EC103
-**test**
+**No files match globbing pattern**
 
 ### EC104
-**test**
+**Missing severity**
 
 ### EC105
-**test**
+**Missing value**
 
 ### EC106
 **test**
 
 ### EC107
-**test**
+**Duplicate property of parent**
 
 ### EC108
-**test**
+**`root` not allowed in section**
 
 ### EC109
-**test**
+**Syntax error in section**
 
 ### EC110
-**test**
+**Severity not applicable to property**
 
 ### EC111
 **test**
@@ -43,4 +43,4 @@ These are the EditorConfig error codes seen in Visual Studio's error list.
 **test**
 
 ### EC115
-**test**
+**Only `root` property allowed**
