@@ -1,4 +1,4 @@
-These are the EditorConfig error codes seen in Visual Studio's error list.
+These are the EditorConfig error codes seen in Visual Studio's error list. If you are seeing errors that you believe shouldn't be there, please open a bug on the [issue tracker](https://github.com/madskristensen/EditorConfigLanguage/issues/).
 
 ## EC101
 **Error level**: Warning
@@ -60,12 +60,12 @@ Syntax error. Usually due to random text added to the file that doesn't look lik
 
 The property name is unknown and might be the result of a typo. If you believe it should be supported, please open a bug on the [issue tracker](https://github.com/madskristensen/EditorConfigLanguage/issues/).
 
-### EC113
+## EC113
 **Error level**: Warning
 
 The specified severity is unknown and unsupported by Visual Studio.
 
-### EC114
+## EC114
 **Error level**: Warning
 
 The specified value is not valid for the property.
