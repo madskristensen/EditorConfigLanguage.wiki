@@ -10,25 +10,30 @@ The property is overwritten by a duplicate property further down in the same sec
 
 The section is also defined later in the same document. 
 
-### EC103
-**No files match globbing pattern**
-Description coming soon...
+## EC103
+**Error level**: Suggestion
 
-### EC104
-**Missing severity**
-Description coming soon...
+The file globbing pattern didn't match any files on disk. Consider removing the section or modify the globbing pattern.
 
-### EC105
-**Missing value**
-Description coming soon...
+## EC104
+**Error level**: Error
 
-### EC106
-**Only `root` property allowed**
-Description coming soon...
+The .NET and C# analyzer properties require a severity to be specified when the value of the property is `true`.
 
-### EC107
-**Duplicate property of parent**
-Description coming soon...
+## EC105
+**Error level**: Error
+
+A property value is missing. All properties must have a valid value.
+
+## EC106
+**Error level**: Error
+
+The `root` property is the only property allowed outside any section and it must be at the top of the document.
+
+## EC107
+**Error level**: Suggestion
+
+A parent .editorconfig document contains the same property with the same value in a section with the same file globbing pattern. Consider removing the property.
 
 ### EC108
 **`root` not allowed in section**
