@@ -16,7 +16,7 @@ These are the EditorConfig error codes seen in Visual Studio's error list.
 **Missing value**
 
 ### EC106
-**test**
+**Only `root` property allowed**
 
 ### EC107
 **Duplicate property of parent**
@@ -41,6 +41,3 @@ These are the EditorConfig error codes seen in Visual Studio's error list.
 
 ### EC114
 **Unknown value**
-
-### EC115
-**Only `root` property allowed**
