@@ -69,3 +69,13 @@ The specified severity is unknown and unsupported by Visual Studio.
 **Error level**: Warning
 
 The specified value is not valid for the property.
+
+## EC115
+**Error level**: Suggestion
+
+There is no need to specify `tab_width` unless it differs from the value of `indent_size`.
+
+## EC116
+**Error level**: Suggestion
+
+When `indent_style` is set to tab, it may be desirable to leave indent_size unspecified so readers may view the file using their preferred indentation width.
