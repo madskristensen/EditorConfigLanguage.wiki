@@ -79,3 +79,8 @@ There is no need to specify `tab_width` unless it differs from the value of `ind
 **Error level**: Suggestion
 
 When `indent_style` is set to tab, it may be desirable to leave indent_size unspecified so readers may view the file using their preferred indentation width.
+
+## EC117
+Error level**: Suggestion
+
+Spces in globbing patterns are allowed, but are often the result of a typo. Make sure the globbing pattern is accurate.
